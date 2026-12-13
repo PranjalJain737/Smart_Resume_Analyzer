@@ -1,0 +1,4 @@
+Name: Aman Gupta
+Education: B.Tech IT
+Experience: 1
+Skills: Python, SQL, Machine Learning, HTML, CSS
