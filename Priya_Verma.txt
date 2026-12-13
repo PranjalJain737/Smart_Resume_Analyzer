@@ -1,0 +1,4 @@
+Name: Priya Verma
+Education: BE CSE
+Experience: 2
+Skills: Java, SQL, Python, HTML, CSS, OOP, JDBC

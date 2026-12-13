@@ -1,0 +1,4 @@
+Name: Arjun Mehta
+Education: B.Tech CSE
+Experience: 0
+Skills: C, C++, Python, HTML, CSS, Java
